@@ -1,5 +1,5 @@
-![Database Schema](https://i.imgur.com/oDK6nuV.png)
-
+# **Schema Information**
+[![Database Schema](https://i.imgur.com/oDK6nuV.png)](https://camo.githubusercontent.com/6454c8350d70466e77f2802264c6c829d9da0152/68747470733a2f2f692e696d6775722e636f6d2f6f444b366e75562e706e67)
 ## User
 * `user_id` PK int 
 * `email` string 
