@@ -1,5 +1,5 @@
 # **Schema Information**
-![db schema](https://i.imgur.com/8OCw907.png)
+![schema ](https://i.imgur.com/sXp3yVV.png)
 
 
 
