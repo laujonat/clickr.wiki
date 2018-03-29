@@ -1,5 +1,6 @@
 # **Schema Information**
-![schema ](https://i.imgur.com/sXp3yVV.png)
+
+[![schema ](https://i.imgur.com/sXp3yVV.png)](https://i.imgur.com/sXp3yVV.png)
 
 
 
