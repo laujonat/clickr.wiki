@@ -52,6 +52,13 @@
   * `AlbumIndex`
   * `AlbumIndexItem`
 
+***
+
+## Comments 
+![comment](https://i.imgur.com/PVupzlu.png)
+* Components 
+  * `CommentsContainer`
+  * `CommentShow` 
 
 ***
 
