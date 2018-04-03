@@ -30,7 +30,6 @@
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
   * `user_id` references `users`
-  * `album_id` references `albums`
   * index on `album_id`
 
 ## `album_photos`
@@ -43,6 +42,7 @@
 | `updated_at`  | datetime   | not null                        |
   * `album_id` references `albums` 
   * `photo_id` references `photos`
+  * index on `[:album_id, :photo_id], unique: true`
 
 ## `comments` 
 | column name | data type  | details                         |
@@ -62,14 +62,13 @@
 |------------|------------|---------------------------------|
 | `id`          | integer    | not null, primary key           |
 | `user_id`     | integer    | not null, indexed, foreign key  |
-| `description` | string     | not null                        |
-| `body` | text     | not null                        |
+| `description` | text     | not null                        |
 | `name`        | string     | not null, indexed                        |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
   * `user_id` references `users`
   * index on `user_id`
-  * index on `user_id` and `name` of album
+  * index on `[:user_id, :name], unique: true`
 
 ## `tags`
 | **column name** | **data type**  | **details**                         |
@@ -82,5 +81,5 @@
 | `updated_at`  | datetime   | not null                        |
   * `user_id` references `users`
   * `photo_id` references `photos`
-  * index on `photo_id` and `body`
+  * index on `[:photo_id, :body], unique: true`
 
