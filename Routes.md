@@ -38,7 +38,7 @@
 * `POST /api/users `
   * Create a new user
 * `GET /api/users/:id `
-  * Get single user information 
+  * Get single user's information 
 
 ### Session 
 * `POST /api/session`
