@@ -34,7 +34,7 @@
   * `album_id` references `albums`
   * index on `album_id`
 
-## `photos_albums`
+## `album_photos`
 | column name | data type  | details                         |
 |-------------|------------|---------------------------------|
 | `id`          | integer    | not null, primary key           |
