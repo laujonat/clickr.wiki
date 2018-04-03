@@ -10,6 +10,8 @@
 | `id`              | integer    | not null, primary key     |
 | `email`           | string     | not null, indexed, unique |
 | `username`        | string     | not null, indexed, unique |
+| `fname`        | string     | not null |
+| `lname`        | string     | optional |
 | `password_digest` | string     | not null                  |
 | `session_token`   | string     | not null, indexed, unique |
 | `avatar_url`      | string     | not null                  |
