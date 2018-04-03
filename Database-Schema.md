@@ -23,6 +23,7 @@
 |-------------|------------|---------------------------------|
 | `id`          | integer    | not null, primary key           |
 | `user_id`     | integer    | not null, indexed, foreign key  |
+| `title` | string       | not null                        |
 | `description` | text       | not null                        |
 | `album_id`    | integer    | optional, indexed, foreign key  |
 | `created_at`  | datetime   | not null                        |
