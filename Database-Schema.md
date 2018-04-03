@@ -25,7 +25,7 @@
 | `user_id`     | integer    | not null, indexed, foreign key  |
 | `photo_id`    | string     | not null, indexed, foreign key  |
 | `description` | text       | not null                        |
-| `album_id`    | integer    | not null, indexed, foreign key  |
+| `album_id`    | integer    | optional, indexed, foreign key  |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
   * `user_id` references `users`
