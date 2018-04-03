@@ -5,52 +5,66 @@
 
 
 ## User
-* `id` PK int 
-* `email` string 
-* `password_digest` string 
-* `session_token` string 
-* `created_at` datetime 
-* `updated_at` datetime 
+| column_name     | data type  | details                   |
+|-----------------|------------|---------------------------|
+| id              | integer    | not null, primary key     |
+| email           | string     | not null, indexed, unique |
+| username        | string     | not null, indexed, unique |
+| password_digest | string     | not null                  |
+| session_token   | string     | not null, indexed, unique |
+| avatar_url      | string     | not null                  |
+| created_at      | datetime   | not null                  |
+| updated_at      | datetime   | not null                  |
 
 ## Photo 
-* `id` PK int 
-* `user_id` int FK - User.id 
-* `photo_url` string 
-* `description` string
-* `album_id` int FK - Album.id 
-* `created_at` datetime 
-* `updated_at` datetime 
+| column_name | data type  | details                         |
+|-------------|------------|---------------------------------|
+| id          | integer    | not null, primary key           |
+| user_id     | integer    | not null, indexed, foreign key  |
+| photo_id    | string     | not null, indexed, foreign key  |
+| description | string     | not null                        |
+| album_id    | integer    | not null, indexed, foreign key  |
+| created_at  | datetime   | not null                        |
+| updated_at  | datetime   | not null                        |
 
 ## PhotosAlbums
-* `id` PK int
-* `photo_id` int FK - Photo.id 
-* `album_id` int FK - Album.id 
-* `created_at` datetime 
-* `updated_at` datetime 
+| column_name | data type  | details                         |
+|-------------|------------|---------------------------------|
+| id          | integer    | not null, primary key           |
+| album_id    | integer    | not null, indexed, foreign key  |
+| photo_id    | string     | not null, indexed, foreign key  |
+| created_at  | datetime   | not null                        |
+| updated_at  | datetime   | not null                        |
 
 
 ## Comment 
-* `id` PK int
-* `photo_id` int FK - Photo.id 
-* `user_id` int FK - User.id 
-* `body` string 
-* `created_at` datetime 
-* `updated_at` datetime 
+| column_name | data type  | details                         |
+|-------------|------------|---------------------------------|
+| id          | integer    | not null, primary key           |
+| photo_id    | integer    | not null, indexed, foreign key  |
+| user_id     | string     | not null, indexed, foreign key  |
+| body        | string     | not null                        |
+| created_at  | datetime   | not null                        |
+| updated_at  | datetime   | not null                        |
 
 
 ## Album 
-* `id` PK int
-* `name` string 
-* `user_id` int FK - User.id
-* `description` string
-* `photo_id` int FK - Photo.id 
-* `created_at` datetime 
-* `updated_at` datetime 
+| column_name | data type  | details                         |
+|-------------|------------|---------------------------------|
+| id          | integer    | not null, primary key           |
+| user_id     | integer    | not null, indexed, foreign key  |
+| photo_id    | string     | not null, indexed, foreign key  |
+| description | string     | not null                        |
+| name        | string     | not null                        |
+| created_at  | datetime   | not null                        |
+| updated_at  | datetime   | not null                        |
 
 ## Tag
-* `id` PK int 
-* `photo_id` int FK - Photo.id 
-* `user_id` int FK - User.id 
-* `body` string 
-* `created_at` datetime 
-* `updated_at` datetime 
+| column_name | data type  | details                         |
+|-------------|------------|---------------------------------|
+| id          | integer    | not null, primary key           |
+| user_id     | integer    | not null, indexed, foreign key  |
+| photo_id    | string     | not null, indexed, foreign key  |
+| body        | string     | not null                        |
+| created_at  | datetime   | not null                        |
+| updated_at  | datetime   | not null                        |
