@@ -1,6 +1,7 @@
 # Sample State 
 
 ```JavaScript
+# Sample State 
 {
   entities: {
     user: {
@@ -18,20 +19,39 @@
       },
     },
     photo: {
-      0: {
-        id: 0,
+      1: {
+        id: 1,
         user_id: 1
-        description: "landscapes",
+        title: "Landscape Beauty",
+        description: "I captured this shot with my favorite camera. Enjoy!",
+        photo_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+        album_id: 1
+      },
+      2: {
+        id: 2,
+        user_id: 1
+        title: "Fall Colors",
+        description: "This is one of my favorite vacation photos.",
+        photo_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+        album_id: 1
+      },
+      3: {
+        id: 3,
+        user_id: 2
+        title: "AJ",
+        description: "AJ sitting on a bench.",
+        photo_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+        album_id: 2
+      },
+      4: {
+        id: 5,
+        user_id: 2
+        title: "Woody Chopping",
+        description: "A picture of my friend chopping down a tree.",
         photo_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
         album_id: 2
       }
-      1: {
-        id: 1,
-        user_id: 2
-        description: "autumn",
-        photo_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
-        album_id: 1
-      }
+      
     },
     photoalbums: {
       1: {
@@ -40,34 +60,56 @@
         album_id: 1
       }
     
-    comment: {
-      11: {
-        id: 11,
+    comments: {
+      1: {
+        id: 1,
         photo_id: 1,
         user_id: 1,
         body: "great photo!"
-      }
-      23: {
-        id: 11,
+      },
+      2: {
+        id: 1,
         photo_id: 2,
         user_id: 1,
         body: "great photo!"
       },
-      album: {
-        11: {
-          id: 11,
+      albums: {
+        1: {
+          id: 1,
           name: "Spring Album",
           user_id: 1, 
           description: "Spring pictures",
+          body: "This album is about spring. Warm colors and spring flavors. Enjoy!"
           photo_id: [1,2]
-          
+        },
+        2: {
+          id: 2,
+          name: "Fall Album",
+          user_id: 1,
+          description: "Fall pictures",
+          body: "This album is about spring. Warm colors and spring flavors. Enjoy!".
+          photo_id: [3, 4]
+        }
+  
       },
-      tag: {
-        11: {
-          id: 11,
-          photo_id: "blue_macaw",
+      tags: {
+        1: {
+          id: 1,
+          photo_id: 1,
           user_id: 1
           body: "minimalist"
+        }
+        2: {
+          id: 2,
+          photo_id: 1,
+          user_id: 1
+          body: "fall"
+        },
+        3: {
+          id: 3,
+          photo_id: 2,
+          user_id: 2
+          body: "blue"
         }
     }
   },
