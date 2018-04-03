@@ -7,14 +7,13 @@
     user: {
       1: {
         id: 1,
-        email: "jon@jon.com"
-        body: "bluebirds like blueberries",
+        email: "jon@jon.com",
+        username: "laujonat",
         author_id: 11,
       },
       2: {
         id: 2,
         email: "jeff@jon.com"
-        body: "bluebirds like blueberries",
         author_id: 11,
       },
     },
