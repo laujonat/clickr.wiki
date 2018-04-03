@@ -7,6 +7,8 @@
 * `/login`
   * User login form route to session creation
 * `/dashboard`
+  * User dashboard with admin controls 
+* `/feed`
   * Main user dashboard feed after displayed after login 
 * `/user/:user_id`
   * Show route for single user 
