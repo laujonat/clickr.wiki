@@ -4,7 +4,7 @@
 # Sample State 
 {
   entities: {
-    user: {
+    users: {
       1: {
         id: 1,
         email: "jon@jon.com",
@@ -17,7 +17,7 @@
         author_id: 11,
       },
     },
-    photo: {
+    photos: {
       1: {
         id: 1,
         user_id: 1
