@@ -28,6 +28,9 @@
 | `album_id`    | integer    | not null, indexed, foreign key  |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
+  * `user_id` references `users`
+  * index on `photo_id`
+  * index on `album_id`
 
 ## `photos_albums`
 | column name | data type  | details                         |
@@ -37,7 +40,8 @@
 | `photo_id`    | string     | not null, indexed, foreign key  |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
-
+  * `album_id` references `albums` 
+  * `photo_id` references `photos`
 
 ## `comments` 
 | column name | data type  | details                         |
@@ -48,7 +52,9 @@
 | `body`        | text       | not null                        |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
-
+  * `photo_id` references `photos` 
+  * `user_id` references `users`
+  * index on `user_id`
 
 ## `albums` 
 | column name | data type  | details                         |
@@ -59,6 +65,8 @@
 | `name`        | string     | not null                        |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
+  * `user_id` references `users`
+  * index on `user_id`
 
 ## `tags`
 | **column name** | **data type**  | **details**                         |
@@ -69,3 +77,6 @@
 | `body`        | string     | not null                        |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
+  * `user_id` references `users`
+  * `photo_id` references `photos`
+
