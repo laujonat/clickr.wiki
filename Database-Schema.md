@@ -23,13 +23,12 @@
 |-------------|------------|---------------------------------|
 | `id`          | integer    | not null, primary key           |
 | `user_id`     | integer    | not null, indexed, foreign key  |
-| `photo_id`    | string     | not null, indexed, foreign key  |
 | `description` | text       | not null                        |
 | `album_id`    | integer    | optional, indexed, foreign key  |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
   * `user_id` references `users`
-  * index on `photo_id`
+  * `album_id` references `albums`
   * index on `album_id`
 
 ## `photos_albums`
@@ -62,11 +61,13 @@
 | `id`          | integer    | not null, primary key           |
 | `user_id`     | integer    | not null, indexed, foreign key  |
 | `description` | string     | not null                        |
-| `name`        | string     | not null                        |
+| `body` | text     | not null                        |
+| `name`        | string     | not null, indexed                        |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
   * `user_id` references `users`
   * index on `user_id`
+  * index on `user_id` and `name` of album
 
 ## `tags`
 | **column name** | **data type**  | **details**                         |
@@ -74,9 +75,10 @@
 | `id`          | integer    | not null, primary key           |
 | `user_id`     | integer    | not null, indexed, foreign key  |
 | `photo_id`    | string     | not null, indexed, foreign key  |
-| `body`        | string     | not null                        |
+| `body`        | string     | not null, indexed                        |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
   * `user_id` references `users`
   * `photo_id` references `photos`
+  * index on `photo_id` and `body`
 
