@@ -7,17 +7,13 @@
         id: 1,
         email: "jon@jon.com"
         body: "bluebirds like blueberries",
-        authorId: 11,
-        likes: 12,
-        currentUserLikes: false
+        author_id: 11,
       },
       2: {
         id: 2,
         email: "jeff@jon.com"
         body: "bluebirds like blueberries",
-        authorId: 11,
-        likes: 12,
-        currentUserLikes: false
+        author_id: 11,
       },
     },
     photo: {
