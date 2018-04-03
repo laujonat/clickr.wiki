@@ -26,12 +26,16 @@
   * Show route for single tag
 
 ## Api Routing 
+### HTML 
+* `GET /` `StaticPagesController#root`
+
+## Api Routing 
 ### Users
 * `GET /api/users `
   * Get user index for session dashboard 
 * `POST /api/users `
   * Create a new user
-* `GET /api/users/:user_id `
+* `GET /api/users/:id `
   * Get single user information 
 
 ### Session 
@@ -45,11 +49,11 @@
   * Retrieve photo index page 
 * `POST /api/photos `
   * Uploading a photo 
-* `GET /api/photos/:photo_id `
+* `GET /api/photos/:id `
   * Retrieval of single photo 
-* `PATCH /api/photos/:photo_id `
+* `PATCH /api/photos/:id `
   * Update photo information
-* `DELETE /api/photos/:photo_id `
+* `DELETE /api/photos/:id `
   * Remove photo
 
 ### Albums 
@@ -57,31 +61,31 @@
   * Retrieve index of albums 
 * `POST /api/albums `
   * Create an album 
-* `GET /api/albums/:album_id `
+* `GET /api/albums/:id `
   * Retrieve single album by id 
-* `PATCH /api/albums/:album_id `
+* `PATCH /api/albums/:id `
   * Update album information
-* `DELETE /api/albums/:album_id `
+* `DELETE /api/albums/:id `
   * Remove an album
 
 ### Comments 
-* `GET /api/photos/:photo_id/comments `
+* `GET /api/comments `
   * Retrieve all comments from single photo
 * `POST /api/photos/:photo_id/comments `
   * Create a comment on a photo
-* `PATCH /api/comments/:comment_id `
+* `PATCH /api/comments/:id `
   * Update comment from photo if it belongs to a user 
-* `DELETE /api/comments/:comment_id `
+* `DELETE /api/comments/:id `
   * Remove a comment from a photo
 
 ### Tags 
 * `GET /api/tags `
   * Retrieve index of tags 
-* `POST /api/photos/:tag_id/tags `
+* `POST /api/photos/:photo_id/tags `
   * Create a tag on a photo
-* `GET /api/tags/:tag_id `
+* `GET /api/tags/:id `
   * Show tag information after user clicks on single tag 
-* `DELETE /api/:tag_id `
+* `DELETE /api/:id `
   * Remove tag from a photo 
 
 
