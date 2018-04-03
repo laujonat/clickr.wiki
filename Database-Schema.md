@@ -4,7 +4,7 @@
 
 
 
-## `user`
+## `users`
 | column name     | data type  | details                   |
 |-----------------|------------|---------------------------|
 | `id`              | integer    | not null, primary key     |
@@ -15,8 +15,10 @@
 | `avatar_url`      | string     | not null                  |
 | `created_at`      | datetime   | not null                  |
 | `updated_at`      | datetime   | not null                  |
+  * index on `username, unique: true`
+  * index on `session_token, unique: true`
 
-## `photo` 
+## `photos` 
 | column name | data type  | details                         |
 |-------------|------------|---------------------------------|
 | `id`          | integer    | not null, primary key           |
@@ -37,7 +39,7 @@
 | `updated_at`  | datetime   | not null                        |
 
 
-## `comment` 
+## `comments` 
 | column name | data type  | details                         |
 |-------------|------------|---------------------------------|
 | `id`          | integer    | not null, primary key           |
@@ -48,7 +50,7 @@
 | `updated_at`  | datetime   | not null                        |
 
 
-## `album` 
+## `albums` 
 | column name | data type  | details                         |
 |------------|------------|---------------------------------|
 | `id`          | integer    | not null, primary key           |
@@ -58,7 +60,7 @@
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
 
-## `tag`
+## `tags`
 | **column name** | **data type**  | **details**                         |
 |-------------|------------|---------------------------------|
 | `id`          | integer    | not null, primary key           |
