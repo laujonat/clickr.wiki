@@ -9,8 +9,8 @@
         id: 1,
         email: "jon@jon.com",
         username: "laujonat",
-        fName: "Jonathan",
-        lName: "Lau",
+        fname: "Jonathan",
+        lname: "Lau",
         avatarUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
         photoId: [1, 2],
         commentId, [1, 2]
@@ -19,8 +19,8 @@
         id: 2,
         email: "alex@alex.com",
         username: "laujonat",
-        fName: "Annie",
-        lName: "Gu",
+        fname: "Annie",
+        lname: "Gu",
         avatarUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
         photoId: [3, 4],
         commentId, [3, 4]
