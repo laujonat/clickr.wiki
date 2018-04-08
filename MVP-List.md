@@ -17,7 +17,6 @@
 * Users will have their own public profiles of photos and albums. 
 * Users will be able to search by photo description, tag, or album name. 
 * Users can create, view (index and show), and edit photos.
-* Users can search for photos through title or tags of a photo. 
 * Users will be able to remove their own photos and all content associated with their photo but not photos that belong to other users. 
 ### 4. `Albums` (04/10/2018, 2 days)
 * Users are able to create their own albums add photos(unique) into them.
