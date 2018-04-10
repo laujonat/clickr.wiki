@@ -65,6 +65,7 @@
 | `id`          | integer    | not null, primary key           |
 | `user_id`     | integer    | not null, indexed, foreign key  |
 | `description` | text     | not null                        |
+| `album_cover` | string     | not null                        |
 | `name`        | string     | not null, indexed                        |
 | `created_at`  | datetime   | not null                        |
 | `updated_at`  | datetime   | not null                        |
