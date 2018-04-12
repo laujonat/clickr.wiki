@@ -13,14 +13,12 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 3. `Dashboard/Photos` (04/06/2018, 2 days)
-* Users will be able to view a timeline of photos sorted by their creation date by both their own and other users. 
+* Users will be able to view a timeline of photos.
 * Users will have their own public profiles of photos and albums. 
-* Users will be able to search by photo description, tag, or album name. 
 * Users can create, view (index and show), and edit photos.
 * Users will be able to remove their own photos and all content associated with their photo but not photos that belong to other users. 
 ### 4. `Albums` (04/10/2018, 2 days)
-* Users are able to create their own albums add photos(unique) into them.
-* User can search for their own and others' albums from search. 
+* Users are able to create their own albums add photos into them.
 * User will have authority to update information of their own albums. (Descriptive text, tags)
 * Users will be able to remove their own albums and all content associated with that album.
 ### 5. `Comments` (04/11/2018, 1 day)
