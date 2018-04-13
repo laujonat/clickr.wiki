@@ -1,4 +1,5 @@
 # Component Hierarchy
+Disclaimer** Many changes have been made to component since project initiation date. 
 ![main](https://i.imgur.com/AUNO9DJ.png)
 * `Root `
   * `App`
